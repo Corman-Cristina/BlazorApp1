@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1", "BlazorApp1\BlazorApp1\BlazorApp1.csproj", "{BA59504F-479F-4D84-AB19-A31F379065F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1.Client", "BlazorApp1\BlazorApp1.Client\BlazorApp1.Client.csproj", "{13903107-6664-40DA-A085-F4A09809BB18}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA59504F-479F-4D84-AB19-A31F379065F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA59504F-479F-4D84-AB19-A31F379065F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA59504F-479F-4D84-AB19-A31F379065F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA59504F-479F-4D84-AB19-A31F379065F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13903107-6664-40DA-A085-F4A09809BB18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13903107-6664-40DA-A085-F4A09809BB18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13903107-6664-40DA-A085-F4A09809BB18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13903107-6664-40DA-A085-F4A09809BB18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64CE7322-E1AD-4816-BBB9-FB68D013AE91}
+	EndGlobalSection
+EndGlobal
